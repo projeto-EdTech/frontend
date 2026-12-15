@@ -878,8 +878,8 @@ export default function Home() {
                         className="absolute inset-0 w-full h-full"
                         src={
                           isAuthenticated
-                            ? "https://www.youtube.com/embed/F3DxOuM7m7k" // Vídeo para usuários logados (VEM AI SABONETE)
-                            : "https://www.youtube.com/embed/dQw4w9WgXcQ" // Vídeo demo para visitantes (Rick Astley)
+                            ? "public/VestibulineDemo.mp4" // Vídeo para usuários logados (VEM AI SABONETE)
+                            : "public/VestibulineDemo.mp4" // Vídeo demo para visitantes (Rick Astley)
                         }
                         title="Conheça o Vestibuline"
                         frameBorder="0"
