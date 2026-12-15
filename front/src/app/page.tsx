@@ -873,19 +873,17 @@ export default function Home() {
                   {/* Right: Video/Image Area */}
                   <div className="relative">
                     <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-video z-10">
-                      {/* YouTube Iframe Embed */}
-                      <iframe
-                        className="absolute inset-0 w-full h-full"
-                        src={
-                          isAuthenticated
-                            ? "public/VestibulineDemo.mp4" // Vídeo para usuários logados (VEM AI SABONETE)
-                            : "public/VestibulineDemo.mp4" // Vídeo demo para visitantes (Rick Astley)
-                        }
+                      {/* Vídeo demo local (front/public/VestibulineDemo.mp4) */}
+                      <video
+                        className="absolute inset-0 w-full h-full object-cover bg-black"
+                        src="/VestibulineDemo.mp4"
                         title="Conheça o Vestibuline"
-                        frameBorder="0"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        allowFullScreen
-                      ></iframe>
+                        controls
+                        playsInline
+                        preload="metadata"
+                      >
+                        Seu navegador não suporta a reprodução de vídeo.
+                      </video>
                     </div>
                   </div>
                 </div>
